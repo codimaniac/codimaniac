@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Anthony 👋
 
-<!--
-**codimaniac/codimaniac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Engineer | React • Next.js • TypeScript
 
-Here are some ideas to get you started:
+I'm a frontend engineer focused on building modern, responsive,
+and performance-conscious web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- Zustand
+- Git & GitHub
+
+## 🚀 What I'm Currently Working On
+
+- Building full-stack web applications
+- Improving my Next.js and TypeScript skills
+- Learning backend development with Node.js
+
+## 📌 Featured Projects
+
+- House of Neeya — E-commerce platform
+- Maglo Finance — Financial dashboard
+- NFT Marketplace
+
+## 📫 Connect With Me
+
+- LinkedIn: [https://www.linkedin.com/in/anthony-akachukwu/]
+- Portfolio: [https://devnaza.netlify.app/]
