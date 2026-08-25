@@ -65,9 +65,9 @@ A fashion e-commerce application for browsing and purchasing footwear, clothing,
 
 ## 📈 GitHub Stats
 
-![Anthony's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=github_dark)
+![Anthony's GitHub Stats](https://github-readme-stats.vercel.app/api?username=codimaniac\&show_icons=true\&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=github_dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=codimaniac\&layout=compact\&theme=github_dark)
 
 ---
 
