@@ -63,11 +63,9 @@ A fashion e-commerce application for browsing and purchasing footwear, clothing,
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Activity
 
-![Anthony's GitHub Stats](https://github-readme-stats.vercel.app/api?username=codimaniac\&show_icons=true\&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=codimaniac\&layout=compact\&theme=github_dark)
+[![GitHub Activity](https://img.shields.io/badge/View%20GitHub%20Activity-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codimaniac)
 
 ---
 
@@ -98,4 +96,8 @@ I'm open to **internships, junior frontend engineering opportunities, freelance 
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=codimaniac\&color=blue\&style=flat-square)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=codimaniac&label=Profile+Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/codimaniac?style=for-the-badge&label=Followers" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/codimaniac?style=for-the-badge&label=Stars" alt="GitHub Stars" />
+</p>
