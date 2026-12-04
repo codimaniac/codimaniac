@@ -65,7 +65,7 @@ A fashion e-commerce application for browsing and purchasing footwear, clothing,
 
 ## 📈 GitHub Activity
 
-[![GitHub Activity](https://img.shields.io/badge/View%20GitHub%20Activity-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codimaniac)
+[![GitHub Activity](https://img.shields.io/badge/View%20GitHub%20Activity-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anthonyakachukwu)
 
 ---
 
@@ -97,7 +97,7 @@ I'm open to **internships, junior frontend engineering opportunities, freelance 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=codimaniac&label=Profile+Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/codimaniac?style=for-the-badge&label=Followers" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/codimaniac?style=for-the-badge&label=Stars" alt="GitHub Stars" />
+  <img src="https://komarev.com/ghpvc/?username=anthonyakachukwu&label=Profile+Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/anthonyakachukwu?style=for-the-badge&label=Followers" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/anthonyakachukwu?style=for-the-badge&label=Stars" alt="GitHub Stars" />
 </p>
